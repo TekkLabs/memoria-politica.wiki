@@ -7,9 +7,18 @@ As melhorias e novas funcionalidades estão divididas em duas frentes de trabalh
 ## Memória Política
 
 ### Versão 1.0.0 - Atual
+
+#### Listar cards de deputados federais.
+##### Status: Feito
+Todos os 513 deputados federais devem ser listados em cards com as informações: Foto, Nome eleitoral e Partido.
+
+#### Permitir que o usuário Aprove ou Reprove um Deputado federal.
+##### Status: Feito
+Deve ser possível para o usuário marcar um deputado como Aprovado ou Reprovado. No card do deputado deve ter botões para realizar essa marcação. Quando a marcação for feita, o card do político deve ir para uma lista separada. Existirão duas listas: Aprovados e Reprovados.
+
 #### Exibir informações detalhadas dos deputados federais.
 ##### Status: A fazer
-Cada deputado federal na sua página deve ter as seguintes informações: Nome, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
+Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
 
 #### Implementar cadastro de críticas textuais para cards aprovados ou reprovados.
 ##### Status: A fazer
