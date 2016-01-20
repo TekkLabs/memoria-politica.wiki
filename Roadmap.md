@@ -1,6 +1,6 @@
 # Roadmap do Memória Política
 
-Este é um documento "vivo". Ele descreve as prioridades do projeto hoje, e tende a mudar com o tempo.
+Este é um documento "vivo". Ele descreve as prioridades do projeto hoje, e tende a mudar com o tempo. O versionamento do app segue o modelo SemVer 2.0.0 (Semantic Versioning). Para mais informacoes sobre política de versionamento, consulte [http://semver.org/](http://semver.org/).
 
 As melhorias e novas funcionalidades estão divididas em duas frentes de trabalho: tarefas a serem feitas no GovInfoParser e tarefas a serem feitas no app android Memória Política. As duas frentes não são isoladas porque frequentemente o desenvolvimento de uma funcionalidade no app depende de alguma funcionalidade do GovInfoParser.
 
