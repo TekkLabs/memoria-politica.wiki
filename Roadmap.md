@@ -21,7 +21,7 @@ Deve ser possível para o usuário marcar um deputado como Aprovado ou Reprovado
 Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
 
 #### Implementar cadastro de críticas textuais para cards aprovados ou reprovados.
-##### Status: A fazer
+##### Status: Em desenvolvimento (Tácio)
 No fim do card do deputado terá escrito o motivo do usuário ter marcado o mesmo como Aprovado ou Reprovado. Quando o usuário selecionar o deputado (entrar nas suas descrições detalhadas) aí será possível ver o texto completo da justificativa (Ex.: "Esse deputado tem fortes indícios de envolvimento em esquemas de corrupção com construtoras").
 
 ### Versão 1.1.0 - "Conhecendo nossos Senadores"
