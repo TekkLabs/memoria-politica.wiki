@@ -25,6 +25,9 @@ Cada deputado federal na sua página deve ter as seguintes informações: Nome e
 No fim do card do deputado terá escrito o motivo do usuário ter marcado o mesmo como Aprovado ou Reprovado. Quando o usuário selecionar o deputado (entrar nas suas descrições detalhadas) aí será possível ver o texto completo da justificativa (Ex.: "Esse deputado tem fortes indícios de envolvimento em esquemas de corrupção com construtoras").
 
 ### Versão 1.1.0 - "Conhecendo nossos Senadores"
+#### Uniformizar a solução para listar Aprovados/Reprovados (Issue #1).
+#### Criar filtros de: Partido, Aprovados, Reprovados.
+#### Permitir ordenação por: Nome asc e desc, Partido, Aprovados/Reprovados asc e desc.
 #### Incluir opção para visualizar cards de senadores.
 #### Exibir informações detalhadas dos senadores.
 #### Habilitar cadastro de críticas textuais para senadores aprovados/reprovados.
