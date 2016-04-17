@@ -6,33 +6,34 @@ As melhorias e novas funcionalidades estão divididas em duas frentes de trabalh
 
 ## Memória Política
 
-### Versão 1.1.0 - "Detalhando os políticos"
-#### Exibir informações detalhadas dos deputados federais.
-##### Status: A fazer
+#### Versão 1.1.0 - "Detalhando os políticos"
+##### Exibir informações detalhadas dos deputados federais.
+###### Status: A fazer
 Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
-#### Uniformizar a solução para listar Aprovados/Reprovados (Issue #1).
-#### Criar filtros de: Partido, Aprovados, Reprovados.
-#### Permitir ordenação por: Nome asc e desc, Partido, Aprovados/Reprovados asc e desc.
+##### Uniformizar a solução para listar Aprovados/Reprovados (Issue #1).
+##### Criar filtros de: Partido, Aprovados, Reprovados.
+##### Permitir ordenação por: Nome asc e desc, Partido, Aprovados/Reprovados asc e desc.
 
-### Versão 1.2.0 - "Detalhando os nossos Senadores"
-#### Incluir opção para visualizar cards de senadores.
-#### Exibir informações detalhadas dos senadores.
-#### Habilitar cadastro de críticas textuais para senadores aprovados/reprovados.
+#### Versão 1.2.0 - "Detalhando os nossos Senadores"
+##### Incluir opção para visualizar cards de senadores.
+##### Exibir informações detalhadas dos senadores.
+##### Habilitar cadastro de críticas textuais para senadores aprovados/reprovados.
 
-### Versão 1.3.0 - ""
-#### A definir...
+#### Versão 1.3.0 - ""
+##### A definir...
 
 
-## Versões passadas
-### Versão 1.0.0 - "Conhecendo nossos Deputados Federais"
-#### Listar cards de deputados federais.
+### Versões passadas
+#### Versão 1.0.0 - "Conhecendo nossos Deputados Federais"
+##### Listar cards de deputados federais.
 Todos os 513 deputados federais devem ser listados em cards com as informações: Foto, Nome eleitoral e Partido.
 
-#### Permitir que o usuário Aprove ou Reprove um Deputado federal.
+##### Permitir que o usuário Aprove ou Reprove um Deputado federal.
 Deve ser possível para o usuário marcar um deputado como Aprovado ou Reprovado. No card do deputado deve ter botões para realizar essa marcação. Quando a marcação for feita, o card do político deve ir para uma lista separada. Existirão duas listas: Aprovados e Reprovados.
 
-#### Implementar cadastro de críticas textuais para cards aprovados ou reprovados.
+##### Implementar cadastro de críticas textuais para cards aprovados ou reprovados.
 No fim do card do deputado terá escrito o motivo do usuário ter marcado o mesmo como Aprovado ou Reprovado. Quando o usuário selecionar o deputado (entrar nas suas descrições detalhadas) aí será possível ver o texto completo da justificativa (Ex.: "Esse deputado tem fortes indícios de envolvimento em esquemas de corrupção com construtoras").
+
 
 
 ## GovInfoParser
