@@ -11,6 +11,7 @@ As melhorias e novas funcionalidades estão divididas em duas frentes de trabalh
 ###### Status: A fazer
 Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
 ##### Uniformizar a solução para listar Aprovados/Reprovados (Issue #1).
+###### Status: Em andamento (Tácio)
 ##### Criar filtros de: Partido, Aprovados, Reprovados.
 ##### Permitir ordenação por: Nome asc e desc, Partido, Aprovados/Reprovados asc e desc.
 
