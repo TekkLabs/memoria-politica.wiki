@@ -6,23 +6,30 @@ As melhorias e novas funcionalidades estão divididas em duas frentes de trabalh
 
 ## Memória Política
 
-#### Versão 1.1.0 - "Detalhando os políticos"
-##### Exibir informações detalhadas dos deputados federais.
-###### Status: A fazer
-Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Informações sobre liderança na casa (Ex.: "Líder do PTB", "Vice-Líder do PT", ...) e Foto oficial.
+#### Versão 1.1.0 - "Visualizando os políticos"
 ##### Uniformizar a solução para listar Aprovados/Reprovados (Issue #1).
 ###### Status: Em andamento (Tácio)
-##### Criar filtros de: Partido, Aprovados, Reprovados.
-##### Permitir ordenação por: Nome asc e desc, Partido, Aprovados/Reprovados asc e desc.
+##### Permitir ordenação por: Nome, Partido, Estado, Aprovados/Reprovados asc e desc.
+###### Status: Em andamento (Tácio)
+##### Adicionar informações sobre deputados federais.
+###### Status: Em andamento (Tácio)
+Cada deputado federal na sua página deve ter as seguintes informações: Nome eleitoral, Nome civil, Partido, Estado e Foto oficial.
+##### Criar filtros/busca por: Partido, Estado, Aprovados, Reprovados.
+###### Status: A fazer
+
+***
 
 #### Versão 1.2.0 - "Detalhando os nossos Senadores"
 ##### Incluir opção para visualizar cards de senadores.
 ##### Exibir informações detalhadas dos senadores.
 ##### Habilitar cadastro de críticas textuais para senadores aprovados/reprovados.
 
+***
+
 #### Versão 1.3.0 - ""
 ##### A definir...
 
+***
 
 ### Versões passadas
 #### Versão 1.0.0 - "Conhecendo nossos Deputados Federais"
